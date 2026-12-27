@@ -4,7 +4,7 @@ An AI companion for mental wellness, built by [Stephen Kimanzi](https://github.c
 
 MindLink is a mental wellness platform that combines a cross-platform mobile app with an AI companion, designed to make everyday emotional support easier to reach. It is a solo-founder project: product, mobile app, API and database design are all built and maintained by one developer.
 
-> **Status:** In active development. This repository contains the Expo mobile client. The API service is developed separately and is not yet published in this repo.
+> **Status:** In active development. This repository contains the Expo mobile client (10 screens: welcome, onboarding, home, Mia chat, sleep, journal, mood, medication, profile and login). The Node.js/Express API lives in a separate private repository.
 
 ## What MindLink is
 
@@ -16,9 +16,9 @@ MindLink is a mental wellness platform that combines a cross-platform mobile app
 ## Tech stack
 
 **Mobile client (this repo)**
-- React Native with Expo and Expo Router (file-based routing)
+- React Native with Expo and React Navigation
 - TypeScript
-- React Native Reanimated and Gesture Handler
+- AsyncStorage, Expo Notifications and Gesture Handler
 
 **Platform**
 - Node.js and Express REST API
@@ -29,14 +29,16 @@ MindLink is a mental wellness platform that combines a cross-platform mobile app
 ## Project structure
 
 ```text
+App.tsx        App entry point
 src/
-  app/         Screens and file-based routes (Expo Router)
+  screens/     Welcome, onboarding, home, chat, sleep, journal, mood, medication, profile, login
+  navigation/  React Navigation setup
   components/  Reusable UI components
-  constants/   Shared constants and theme values
-  hooks/       Custom React hooks
-  global.css   Global styles
+  hooks/       Auth and push-notification hooks
+  services/    API client
+  theme/       Design tokens
+  utils/       Shared utilities
 assets/        Images and static assets
-scripts/       Project utility scripts
 ```
 
 ## Getting started
@@ -53,7 +55,7 @@ Start the development server:
 npx expo start
 ```
 
-Then open the app in a development build, an Android emulator, an iOS simulator, or Expo Go. Start developing by editing the files inside `src/app`.
+Then open the app in a development build, an Android emulator, an iOS simulator, or Expo Go. The client expects the MindLink API to be reachable; in development it locates the backend on your local network.
 
 Other scripts:
 
@@ -66,7 +68,7 @@ npm run lint      # Run ESLint
 
 ## Roadmap
 
-- Publish the API service and document the endpoints used by the client
+- Deploy the API service and point the client at the production URL
 - Add screenshots and a short demo of the companion experience
 - Expand automated tests for authentication and core user flows
 - Prepare store-ready builds with EAS

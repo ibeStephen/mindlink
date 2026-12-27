@@ -1,7 +1,33 @@
 {
   "name": "mindlink",
-  "version": "1.0.0",
+  "version": "0.1.0",
+  "description": "MindLink \u2014 an AI companion for mental wellness. React Native / Expo mobile client.",
   "main": "node_modules/expo/AppEntry.js",
+  "author": "Stephen Kimanzi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ibeStephen/mindlink.git"
+  },
+  "homepage": "https://github.com/ibeStephen/mindlink",
+  "bugs": {
+    "url": "https://github.com/ibeStephen/mindlink/issues"
+  },
+  "keywords": [
+    "mindlink",
+    "mental-wellness",
+    "ai-companion",
+    "react-native",
+    "expo",
+    "typescript"
+  ],
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "lint": "expo lint"
+  },
   "dependencies": {
     "@expo-google-fonts/dm-sans": "*",
     "@expo-google-fonts/dm-serif-display": "*",
@@ -28,13 +54,6 @@
   "devDependencies": {
     "@types/react": "~19.3.0",
     "typescript": "~6.0.3"
-  },
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web",
-    "lint": "expo lint"
   },
   "private": true
 }

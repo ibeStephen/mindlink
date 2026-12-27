@@ -1,56 +1,80 @@
-# Welcome to your Expo app 👋
+# MindLink
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An AI companion for mental wellness, built by [Stephen Kimanzi](https://github.com/ibeStephen).
 
-## Get started
+MindLink is a mental wellness platform that combines a cross-platform mobile app with an AI companion, designed to make everyday emotional support easier to reach. It is a solo-founder project: product, mobile app, API and database design are all built and maintained by one developer.
 
-1. Install dependencies
+> **Status:** In active development. This repository contains the Expo mobile client. The API service is developed separately and is not yet published in this repo.
 
-   ```bash
-   npm install
-   ```
+## What MindLink is
 
-2. Start the app
+- A React Native / Expo mobile app for iOS, Android and web
+- An AI companion experience powered by OpenAI GPT-4o
+- A Node.js / Express API backed by MongoDB Atlas
+- Secure authentication using JWT access tokens with refresh-token rotation
 
-   ```bash
-   npx expo start
-   ```
+## Tech stack
 
-In the output, you'll find options to open the app in a
+**Mobile client (this repo)**
+- React Native with Expo and Expo Router (file-based routing)
+- TypeScript
+- React Native Reanimated and Gesture Handler
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+**Platform**
+- Node.js and Express REST API
+- MongoDB Atlas
+- JWT authentication with refresh-token rotation
+- OpenAI GPT-4o integration
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Project structure
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+src/
+  app/         Screens and file-based routes (Expo Router)
+  components/  Reusable UI components
+  constants/   Shared constants and theme values
+  hooks/       Custom React hooks
+  global.css   Global styles
+assets/        Images and static assets
+scripts/       Project utility scripts
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Getting started
 
-### Other setup steps
+Install dependencies:
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+npm install
+```
 
-## Learn more
+Start the development server:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npx expo start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Then open the app in a development build, an Android emulator, an iOS simulator, or Expo Go. Start developing by editing the files inside `src/app`.
 
-## Join the community
+Other scripts:
 
-Join our community of developers creating universal apps.
+```bash
+npm run android   # Start on Android
+npm run ios       # Start on iOS
+npm run web       # Start on web
+npm run lint      # Run ESLint
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Roadmap
+
+- Publish the API service and document the endpoints used by the client
+- Add screenshots and a short demo of the companion experience
+- Expand automated tests for authentication and core user flows
+- Prepare store-ready builds with EAS
+
+## Author
+
+**Stephen Kimanzi** — Computer Science graduate and mobile developer based in Thika, Kenya, specialising in React Native, Expo and TypeScript, with full-stack experience across Node.js, Express and MongoDB.
+
+## Licence
+
+See [LICENSE](LICENSE).
